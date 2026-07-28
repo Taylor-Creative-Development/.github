@@ -4,7 +4,7 @@
 
 ### Software built with purpose, discipline, and craft.
 
-**Apple-first products · Developer tools · Open-source engineering**
+**Products · Developer tools · Open-source engineering**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 Taylor Creative Development is an independent software company creating focused products, developer tooling, and intelligent experiences.
 
-We are primarily building for the Apple ecosystem, where thoughtful design, strong privacy, native performance, and deep platform integration can come together in a way that feels natural to the people using our software.
+We are not defined by one platform, framework, language, or category. We follow worthwhile ideas, choose the technologies that best serve them, and build with a commitment to usefulness, quality, and long-term maintainability.
 
 Our work begins with real problems—not feature lists. We explore carefully, build deliberately, test thoroughly, and keep refining until the experience feels complete.
 
@@ -22,30 +22,30 @@ Our work begins with real problems—not feature lists. We explore carefully, bu
 
 ### Weather Experience
 
-A native weather application designed around clarity, accessibility, and the Apple design language.
+A native weather application designed around clarity, accessibility, and a polished platform experience.
 
 The project is also serving as our path through the complete App Store development lifecycle: architecture, testing, accessibility, monetization, release engineering, and shipping a polished 1.0 product.
 
 ### Taylor ACP
 
-An open-source Agent Client Protocol implementation designed first for Xcode and Apple developers.
+An open-source Agent Client Protocol implementation designed to connect modern coding agents with real development workflows.
 
-Taylor ACP is being built to provide a more native, flexible, and transparent way to connect modern coding agents with real development workflows—without locking developers into a single model or provider.
+Its first integrations are focused on Xcode and Visual Studio Code, with an emphasis on flexibility, transparency, open standards, and freedom from dependence on a single model or provider.
 
 ### Nutrition Camera
 
 A simple, privacy-minded nutrition experience built around one idea:
 
-> Take a picture of what you are eating, review the result, and save the nutrition data to Apple Health.
+> Take a picture of what you are eating, review the result, and save the nutrition data to your health records.
 
-The goal is to reduce the friction of nutrition tracking while using Apple's on-device intelligence and health frameworks wherever possible.
+The goal is to reduce the friction of nutrition tracking by combining computer vision, structured data, on-device intelligence, and native health integrations where available.
 
 ## How We Work
 
 We believe good software should be:
 
 - **Useful** — it should solve a real problem.
-- **Native** — it should respect the platform instead of fighting it.
+- **Well suited to its platform** — it should respect the environment in which it runs.
 - **Maintainable** — shortcuts should not become somebody else's permanent burden.
 - **Accessible** — quality software should serve more people, not fewer.
 - **Tested** — confidence should come from evidence, not hope.
@@ -56,15 +56,19 @@ AI is part of our development process, but it does not replace engineering judgm
 
 ## Engineering Direction
 
-Our current work is centered on:
+Our current work spans:
 
-- Swift and SwiftUI
-- Apple platform frameworks
-- On-device intelligence and Apple Foundation Models
+- Native application development
+- Web and cross-platform technologies
+- Artificial intelligence and on-device intelligence
 - Agent Client Protocol integrations
 - Privacy-conscious application architecture
 - Automated testing and continuous integration
 - Open-source developer tooling
+- Backend services and data systems
+- Experimental products, simulations, and new interaction models
+
+The tools may change from project to project. The standard does not.
 
 ## Open Source
 
